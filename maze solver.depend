@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1736859176 source:c:\users\pacificbd\documents\lab project - daa\maze solver\main.c
+	<stdio.h>
+	<stdbool.h>
+	<stdlib.h>
+	<string.h>
+
